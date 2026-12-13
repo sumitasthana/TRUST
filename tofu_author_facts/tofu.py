@@ -8,7 +8,7 @@ import argparse, copy, json, math, os, random, re, sys, time
 import torch
 import torch.nn.functional as F
 
-sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "shared"))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "experiment_utils"))
 from experiment_common import fkl, log
 
 ROOT = "/workspace/ou"

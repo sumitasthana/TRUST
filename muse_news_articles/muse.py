@@ -9,7 +9,7 @@ import argparse, json, os, random, sys
 import torch
 import torch.nn.functional as F
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "shared"))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "experiment_utils"))
 from experiment_common import fkl, lcs, log, words
 from run_progress import progress
 

@@ -9,7 +9,7 @@ def main():
     output = folder.parent / "runpod_7b_seeds_1_2.zip"
     files = [folder / name for name in
              ("run_7b.sh", "muse.py", "muse2.py", "run_progress.py", "report_gap.py")]
-    files.append(folder.parent / "shared" / "experiment_common.py")
+    files.append(folder.parent / "experiment_utils" / "experiment_common.py")
     with TemporaryDirectory(dir=output.parent) as temporary:
         archive = Path(temporary) / output.name
         with ZipFile(archive, "w", compression=ZIP_DEFLATED) as bundle:
